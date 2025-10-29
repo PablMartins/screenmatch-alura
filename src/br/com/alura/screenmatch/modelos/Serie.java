@@ -7,6 +7,11 @@ public class Serie extends Titulo{
     private boolean ativa;
     private int minutosPorEpisodio;
 
+    public Serie (String nome, int anoLancamento) {
+        super(nome, anoLancamento);
+
+    }
+
     public void setTemporadas(int temporadas) {
         this.temporadas = temporadas;
     }

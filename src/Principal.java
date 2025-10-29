@@ -5,32 +5,19 @@ import br.com.alura.screenmatch.modelos.Filme;
 import br.com.alura.screenmatch.modelos.Serie;
 
 import java.util.ArrayList;
+import java.util.Objects;
 
 public class Principal {
     public static void main(String[] args) {
-        Filme meuFilme = new Filme();
-        meuFilme.setNome("Kung Fu Panda 2");
-        meuFilme.setAnoDeLancamento(2020);
+        Filme meuFilme = new Filme("Kung Fu Panda 2", 2020);
+        System.out.println(meuFilme.getNome());
         meuFilme.setDuracaoEmMinutos(150);
 
-        Filme outroFilme = new Filme();
-        outroFilme.setNome("Kung Fu Panda 3");
-        outroFilme.setAnoDeLancamento(2020);
+        Filme outroFilme = new Filme("Kung Fu Panda 3", 2022);
         outroFilme.setDuracaoEmMinutos(180);
 
-        Filme filmeNovo = new Filme();
-        filmeNovo.setNome("Kung Fu Panda 1");
-        filmeNovo.setAnoDeLancamento(2017);
+        Filme filmeNovo = new Filme("Kung Fu Panda 1", 2018);
         filmeNovo.setDuracaoEmMinutos(160);
-
-        ArrayList<Filme> listaDeFilmes = new ArrayList<>();
-        listaDeFilmes.add(filmeNovo);
-        listaDeFilmes.add(meuFilme);
-        listaDeFilmes.add(outroFilme);
-        System.out.println("Numero de filmes disponiveis: " + listaDeFilmes.size());
-        System.out.println("Primeiro filme da franquia: " + listaDeFilmes.get(0).getNome());
-        System.out.println(listaDeFilmes);
-        System.out.println("toString do filme: " + listaDeFilmes.get(0).toString());
 
         meuFilme.exibeFichaTecnica();
         meuFilme.avalia(3);
@@ -39,9 +26,9 @@ public class Principal {
         System.out.println(meuFilme.getTotalDeAvaliacoes());
         System.out.println(meuFilme.pegaMedia());
 
-        Serie lost= new Serie();
-        lost.setNome("Lost");
-        lost.setAnoDeLancamento(2001);
+        Serie lost = new Serie("Lost", 2001);
+        System.out.println(lost.getNome() + lost.getAnoDeLancamento());
+
         lost.exibeFichaTecnica();
         lost.setTemporadas(10);
         lost.setEpisodiosPorTemporada(10);
@@ -61,6 +48,17 @@ public class Principal {
         episodio.setNumero(1);
         episodio.setTotalVisualizacoes(50000);
         filtro.filtro(episodio);
+
+        ArrayList<Filme> listaDeFilmes = new ArrayList<>();
+        listaDeFilmes.add(filmeNovo);
+        listaDeFilmes.add(meuFilme);
+        listaDeFilmes.add(outroFilme);
+        System.out.println("Numero de filmes disponiveis: " + listaDeFilmes.size());
+        System.out.println("Primeiro filme da franquia: " + listaDeFilmes.get(0).getNome());
+        System.out.println(listaDeFilmes);
+        System.out.println("toString do filme: " + listaDeFilmes.get(0).toString());
+
+
 
     }
 }

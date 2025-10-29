@@ -8,6 +8,9 @@ public class Titulo {
     private int totalDeAvaliacoes;
     private int duracaoEmMinutos;
 
+    public Titulo(String nome, int anoDeLancamento) {
+    }
+
     public void setNome(String nome) {
         this.nome = nome;
     }
