@@ -1,3 +1,5 @@
+package br.com.alura.principal;
+
 import br.com.alura.screematch.CalculadoraDeTempo.CalculadoraDeTempo;
 import br.com.alura.screematch.CalculadoraDeTempo.FiltroRecomendacao;
 import br.com.alura.screenmatch.modelos.Episodio;
@@ -5,7 +7,6 @@ import br.com.alura.screenmatch.modelos.Filme;
 import br.com.alura.screenmatch.modelos.Serie;
 
 import java.util.ArrayList;
-import java.util.Objects;
 
 public class Principal {
     public static void main(String[] args) {

@@ -24,7 +24,7 @@ public class Filme extends Titulo implements Classificavel{
 
     @Override
     public String toString() {
-        return "Filme: " + this.getNome() + " Ano de lançamento " + this.getAnoDeLancamento();
+        return "Filme: " + this.getNome() + " Ano de lançamento: (" + this.getAnoDeLancamento() + ")";
     }
 }
 
